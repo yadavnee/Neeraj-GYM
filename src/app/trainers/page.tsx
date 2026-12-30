@@ -1,44 +1,62 @@
 "use client";
 import React from 'react';
-import { motion } from 'framer-motion';
+import Link from 'next/link';
 
 const trainers = [
-  { name: 'Neeraj', role: 'Head Coach & Founder', ext: 'Strength & Conditioning', badge: 'PRO' },
-  { name: 'Aria Spark', role: 'HIIT Specialist', ext: 'Agility & Speed', badge: 'MASTER' },
-  { name: 'Zane Cyber', role: 'Biomechanics Expert', ext: 'Recovery & Posture', badge: 'ELITE' },
-  { name: 'Nova Flow', role: 'Yoga & Flexibility', ext: 'Mindfulness', badge: 'PRO' },
+  { name: 'Neeraj Yadav', initials: 'NY', role: 'Founder & Strength Lead', ext: 'Powerlifting & Hypertrophy', badge: 'LEAD' },
+  { name: 'Rohan Mehta', initials: 'RM', role: 'Conditioning Specialist', ext: 'Athletic Agility & HIIT', badge: 'SENIOR' },
+  { name: 'Vikram Nair', initials: 'VN', role: 'Mobility & Rehab Coach', ext: 'Posture & Joint Stability', badge: 'COACH' },
+  { name: 'Ananya Kulkarni', initials: 'AK', role: 'Nutrition & Core Coach', ext: 'Body Recomposition', badge: 'COACH' },
 ];
 
 export default function TrainersPage() {
   return (
-    <div style={{ padding: '80px 8%', minHeight: '100vh' }}>
-      <h1 style={{ fontSize: '3.5rem', textAlign: 'center', marginBottom: '20px' }}>
-        MEET YOUR <span className="text-glow-red" style={{ color: 'var(--accent-neon-red)' }}>MASTERS</span>
+    <div style={{ padding: '72px 8%', minHeight: 'calc(100vh - 90px)' }}>
+      <h1 style={{ fontSize: '2.8rem', marginBottom: '12px', fontWeight: 800 }}>
+        COACHING <span style={{ color: 'var(--accent-neon-red)' }}>TEAM</span>
       </h1>
-      <p style={{ textAlign: 'center', color: 'var(--text-secondary)', marginBottom: '60px' }}>Trained professionals ready to rebuild you.</p>
-      
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '40px' }}>
+      <p style={{ color: 'var(--text-secondary)', marginBottom: '40px' }}>
+        Work directly with Mumbai floor coaches for form feedback, session scheduling, and program reviews.
+      </p>
+
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '24px' }}>
         {trainers.map((t, i) => (
-          <motion.div 
+          <div
             key={i}
             className="glass-panel"
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: i * 0.1, duration: 0.5 }}
-            whileHover={{ y: -10, boxShadow: '0 0 30px rgba(255,51,102,0.3)', borderColor: 'var(--accent-neon-red)' }}
-            style={{ padding: '30px', textAlign: 'center', position: 'relative', overflow: 'hidden' }}
+            style={{ padding: '28px', textAlign: 'center', position: 'relative' }}
           >
-            <div style={{ position: 'absolute', top: '10px', right: '10px', background: 'var(--accent-neon-red)', color: 'white', padding: '4px 8px', borderRadius: '4px', fontSize: '0.7rem', fontWeight: 900 }}>
+            <div style={{ position: 'absolute', top: '14px', right: '14px', background: '#1e293b', border: '1px solid #334155', color: 'var(--accent-neon-red)', padding: '3px 9px', borderRadius: '4px', fontSize: '0.7rem', fontWeight: 700 }}>
               {t.badge}
             </div>
-            {/* Placeholder for trainer image */}
-            <div style={{ width: '120px', height: '120px', background: 'linear-gradient(45deg, #111, #333)', borderRadius: '50%', margin: '0 auto 20px auto', border: '2px solid var(--accent-neon-red)' }} />
-            
-            <h3 style={{ fontSize: '1.5rem', marginBottom: '8px' }}>{t.name}</h3>
-            <p style={{ color: 'var(--accent-electric-blue)', fontWeight: 700, marginBottom: '8px' }}>{t.role}</p>
+            <div style={{
+              width: '88px',
+              height: '88px',
+              background: '#1e293b',
+              borderRadius: '50%',
+              margin: '0 auto 18px auto',
+              border: '2px solid var(--accent-neon-red)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              fontSize: '1.5rem',
+              fontWeight: 800,
+              color: '#f8fafc',
+            }}>
+              {t.initials}
+            </div>
+
+            <h3 style={{ fontSize: '1.35rem', marginBottom: '6px' }}>{t.name}</h3>
+            <p style={{ color: 'var(--accent-electric-blue)', fontWeight: 600, fontSize: '0.92rem', marginBottom: '6px' }}>{t.role}</p>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>Focus: {t.ext}</p>
-            <button className="btn-outline" style={{ marginTop: '24px', width: '100%', fontSize: '0.85rem' }}>BOOK SESSION</button>
-          </motion.div>
+            <Link
+              href="/pricing"
+              className="btn-outline"
+              style={{ marginTop: '20px', width: '100%', fontSize: '0.82rem', display: 'inline-block' }}
+            >
+              BOOK SESSION
+            </Link>
+          </div>
         ))}
       </div>
     </div>

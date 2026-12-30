@@ -1,24 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&family=Outfit:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap');
 
 :root {
-  /* Gen-Z Dark Mode Neon Theme */
-  --bg-primary: #050505;
-  --bg-secondary: #111111;
-  --bg-glass: rgba(17, 17, 17, 0.6);
-  --bg-card: rgba(255, 255, 255, 0.03);
+  /* Structured Executive Dark Studio Palette */
+  --bg-primary: #0b0f17;
+  --bg-secondary: #131a26;
+  --bg-glass: rgba(15, 22, 34, 0.95);
+  --bg-card: #161e2e;
 
-  --accent-neon-red: #ff3366;
-  --accent-electric-blue: #00f0ff;
-  --accent-purple: #9d4edd;
-  --accent-gold: #ffaa00;
+  --accent-neon-red: #f59e0b;
+  --accent-electric-blue: #38bdf8;
+  --accent-purple: #d97706;
+  --accent-gold: #f2c811;
 
-  --text-primary: #ffffff;
-  --text-secondary: #a0a0a0;
-  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+
   --font-primary: 'Inter', sans-serif;
   --font-heading: 'Outfit', sans-serif;
 
-  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-smooth: all 0.2s ease;
 }
 
 * {
@@ -47,69 +47,66 @@ a {
   text-decoration: none;
 }
 
-/* Base Glass Effect Utility */
+/* Structured Surface Panel */
 .glass-panel {
-  background: var(--bg-glass);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 12px;
+  background: var(--bg-secondary);
+  border: 1px solid #263145;
+  border-radius: 10px;
 }
 
-/* Glow Utilities */
+/* Crisp Accent Utilities (Zero Neon Blur) */
 .text-glow-red {
-  text-shadow: 0 0 10px rgba(255, 51, 102, 0.5), 0 0 20px rgba(255, 51, 102, 0.3);
+  text-shadow: none;
 }
 
 .text-glow-blue {
-  text-shadow: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3);
+  text-shadow: none;
 }
 
 .neon-border {
-  box-shadow: 0 0 10px rgba(0, 240, 255, 0.2), inset 0 0 10px rgba(0, 240, 255, 0.1);
-  border: 1px solid var(--accent-electric-blue);
+  box-shadow: none;
+  border: 1px solid #2b4560;
 }
 
-/* Buttons */
+/* Action Controls */
 .btn-primary {
-  background: linear-gradient(135deg, var(--accent-neon-red), var(--accent-purple));
-  color: white;
-  border: none;
-  padding: 12px 28px;
+  background: #f59e0b;
+  color: #0b0f17;
+  border: 1px solid #f59e0b;
+  padding: 11px 24px;
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 1rem;
-  border-radius: 8px;
+  font-size: 0.92rem;
+  border-radius: 6px;
   cursor: pointer;
   transition: var(--transition-smooth);
-  box-shadow: 0 4px 15px rgba(255, 51, 102, 0.3);
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.6px;
 }
 
 .btn-primary:hover {
-  transform: translateY(-2px) scale(1.02);
-  box-shadow: 0 8px 25px rgba(255, 51, 102, 0.5);
+  background: #fbbf24;
+  border-color: #fbbf24;
 }
 
 .btn-outline {
   background: transparent;
-  color: var(--accent-electric-blue);
-  border: 2px solid var(--accent-electric-blue);
-  padding: 10px 26px;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  padding: 10px 22px;
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 1rem;
-  border-radius: 8px;
+  font-size: 0.92rem;
+  border-radius: 6px;
   cursor: pointer;
   transition: var(--transition-smooth);
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.6px;
 }
 
 .btn-outline:hover {
-  background: rgba(0, 240, 255, 0.1);
-  box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: #64748b;
 }
 
 /* Custom Scrollbar */
@@ -120,7 +117,7 @@ a {
   background: var(--bg-primary);
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--bg-card);
+  background: #263145;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {

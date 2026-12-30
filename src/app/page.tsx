@@ -12,13 +12,13 @@ export default function Home() {
 
       <main className={styles.main}>
         <section className={styles.hero}>
-          <h2 className={styles.heroSub}>STRENGTH &amp; CONDITIONING HUB</h2>
+          <h2 className={styles.heroSub}>STRENGTH &amp; CONDITIONING STUDIO · MUMBAI</h2>
           <h1 className={styles.heroTitle}>
             ELEVATE YOUR <br />
-            <span className="text-glow-red" style={{ color: 'var(--accent-neon-red)' }}>PERFORMANCE</span>
+            <span style={{ color: 'var(--accent-neon-red)' }}>PERFORMANCE</span>
           </h1>
           <p className={styles.heroDesc}>
-            Interactive 3D equipment showcase, structured weekly split planning, and Prisma-backed training session booking.
+            Structured weekly training splits, progressive strength blocks, and coached floor sessions tailored for steady athletic progress.
           </p>
           <div className={styles.heroActions}>
             <Link href="/pricing" className="btn-primary">START MEMBERSHIP</Link>
@@ -27,16 +27,16 @@ export default function Home() {
           
           <div className={styles.statsContainer}>
             <div className={`glass-panel ${styles.statBox}`}>
-              <h3>10K+</h3>
-              <p>Active Members</p>
+              <h3>05:30–22:30</h3>
+              <p>Daily Floor Hours</p>
             </div>
             <div className={`glass-panel ${styles.statBox}`}>
-              <h3>50+</h3>
-              <p>Elite Trainers</p>
+              <h3>4 Coaches</h3>
+              <p>Strength &amp; Mobility</p>
             </div>
             <div className={`glass-panel ${styles.statBox}`}>
-              <h3>1M+</h3>
-              <p>Calories Burned</p>
+              <h3>2–6 Days</h3>
+              <p>Custom Weekly Splits</p>
             </div>
           </div>
         </section>
