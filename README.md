@@ -1,55 +1,24 @@
-# Neeraj Gym 🏋️‍♂️
+# Neeraj Gym — 3D Fitness & Training Studio
 
-An elite, high-performance, Gen-Z focused 3D fitness web application and platform. 
+Full-stack gym and workout platform built with **Next.js 16 (App Router)**, **TypeScript**, **Three.js / React Three Fiber**, **Framer Motion**, and **Prisma (SQLite)**.
 
-This platform redefines the fitness industry with immersive 3D technology, neural network-inspired AI Workout Coaching, and a premium "neon-glassmorphism" aesthetic built completely from scratch without relying on generic component libraries.
+- **Repository:** [github.com/yadavnee/Neeraj-GYM](https://github.com/yadavnee/Neeraj-GYM)
 
-## 🚀 Key Features
+## Key Features
+- Interactive **Three.js / React Three Fiber** 3D hero viewport
+- Multi-route App Router interface (`/about`, `/services`, `/trainers`, `/pricing`, `/ai-coach`, `/login`, `/dashboard`, `/admin`)
+- Keyword-aware training assistant widget and Prisma ORM session/booking server actions
 
-* **Immersive 3D Canvas:** A stunning interactive hero background rendering geometric particles and cinematic lighting via `Three.js` and `@react-three/fiber`.
-* **AI Coach & Chatbot:** An embedded generative gym assistant utilizing interactive Framer Motion portals to give users hyper-personalized workout plans.
-* **High-End Gen-Z Aesthetics:** Custom dark-mode utility system relying heavily on backdrop filters (glassmorphism), neon glows, and high-performance micro-animations.
-* **Fully Responsive & Interactive:** Fluid transitions and fully reactive layouts built purely with Vanilla CSS architecture.
-* **Secure Backend Architecture:** Complete user integration featuring live session bookings, account management, and a restricted Admin Override interface powered by a secure local SQLite Database and highly-performant Next.js `Server Actions`.
+## Local Setup
+```bash
+git clone https://github.com/yadavnee/Neeraj-GYM.git
+cd Neeraj-GYM
+npm install
+npx prisma db push
+npm run dev
+```
+*(Note: Because `/dashboard` and `/admin` use dynamic Next.js server actions with Prisma SQLite, run locally or host on a Node-enabled platform rather than static HTML hosting.)*
 
-## 🛠 Tech Stack
-
-* **Frontend Framework:** Next.js (App Router), React 18+, TypeScript
-* **Styling:** Custom Vanilla CSS UI/UX Design System 
-* **3D Engineering:** Three.js, React Three Fiber, Drei
-* **Motion Design:** Framer Motion
-* **Database & ORM:** Prisma ORM with SQLite
-
-## 🔥 Getting Started
-
-### Prerequisites
-* Node.js 18.17+ installed
-
-### Installation & Launch
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/yadavnee/Neeraj-GYM.git
-   cd Neeraj-GYM
-   ```
-
-2. **Install all dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Initialize the local database:**
-   ```bash
-   npx prisma db push
-   ```
-
-4. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-
-5. Open your browser and navigate to [http://localhost:3000](http://localhost:3000) to experience the site.
-
----
-
-*© 2026 Neeraj Gym. All Rights Reserved. Created by Neeraj.*
+## Developer
+**Neeraj Yadav** — B.Sc. Computer Science (2024–2027), Thakur College of Science & Commerce, Mumbai  
+[GitHub](https://github.com/yadavnee) · [LinkedIn](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) · [neerajjyadavv11@gmail.com](mailto:neerajjyadavv11@gmail.com)

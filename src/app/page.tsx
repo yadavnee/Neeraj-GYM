@@ -12,17 +12,17 @@ export default function Home() {
 
       <main className={styles.main}>
         <section className={styles.hero}>
-          <h2 className={styles.heroSub}>WELCOME TO THE FUTURE OF FITNESS</h2>
+          <h2 className={styles.heroSub}>STRENGTH &amp; CONDITIONING HUB</h2>
           <h1 className={styles.heroTitle}>
             ELEVATE YOUR <br />
             <span className="text-glow-red" style={{ color: 'var(--accent-neon-red)' }}>PERFORMANCE</span>
           </h1>
           <p className={styles.heroDesc}>
-            Join the most elite fitness brand with Gen-Z aesthetics, cutting-edge AI workout planners, and immersive 3D equipment tracking.
+            Interactive 3D equipment showcase, structured weekly split planning, and Prisma-backed training session booking.
           </p>
           <div className={styles.heroActions}>
-            <button className="btn-primary">START FREE TRIAL</button>
-            <button className="btn-outline">EXPLORE AI PLANS</button>
+            <Link href="/pricing" className="btn-primary">START MEMBERSHIP</Link>
+            <Link href="/ai-coach" className="btn-outline">WORKOUT PLANNER</Link>
           </div>
           
           <div className={styles.statsContainer}>

@@ -6,7 +6,7 @@ import { MessageSquare, X, Send } from 'lucide-react';
 export default function Chatbot() {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<{sender: 'user' | 'ai', text: string}[]>([
-    { sender: 'ai', text: "Welcome to Neeraj Gym's Neural Network. Ask me about training, nutrition, or memberships." }
+    { sender: 'ai', text: "Hi! Ask me about strength splits, nutrition macros, training plans, or membership tiers at Neeraj Gym." }
   ]);
   const [input, setInput] = useState('');
   const [mounted, setMounted] = useState(false);
@@ -17,16 +17,22 @@ export default function Chatbot() {
 
   const sendMessage = () => {
     if (!input.trim()) return;
+    const query = input.trim().toLowerCase();
     setMessages(prev => [...prev, { sender: 'user', text: input }]);
     setInput('');
-    
-    // Simulate AI response
+
+    let reply = "Check the Services and Pricing pages for class timings, coaching programs, and custom split templates.";
+    if (/diet|food|protein|macro|cut|bulk|nutrition/.test(query)) {
+      reply = "Target 1.6–2.2g protein per kg of bodyweight alongside whole carbs around training. Use the Workout Planner page to pair training volume with recovery calories.";
+    } else if (/price|plan|member|join|cost|fee/.test(query)) {
+      reply = "Flexible monthly and coaching tiers are listed on the Pricing page with full strength floor and trainer access.";
+    } else if (/workout|split|chest|back|leg|strength|cardio/.test(query)) {
+      reply = "A balanced 4-day Upper/Lower split or Push-Pull-Legs schedule works well for progressive overload. Visit Trainers or Services to book a coaching session.";
+    }
+
     setTimeout(() => {
-      setMessages(prev => [...prev, { 
-        sender: 'ai', 
-        text: "I've processed your query. As an AI coach, I recommend combining hyper-focused workouts with our elite recovery lab. Check our Services page!" 
-      }]);
-    }, 1000);
+      setMessages(prev => [...prev, { sender: 'ai', text: reply }]);
+    }, 350);
   };
 
   if (!mounted) return null;
@@ -79,7 +85,7 @@ export default function Chatbot() {
             }}
           >
             <div style={{ padding: '16px', background: 'rgba(0,0,0,0.4)', borderBottom: '1px solid rgba(255,255,255,0.1)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-              <h3 style={{ margin: 0, fontSize: '1.2rem', color: 'var(--accent-electric-blue)' }}>AI COACH</h3>
+              <h3 style={{ margin: 0, fontSize: '1.1rem', color: 'var(--accent-electric-blue)' }}>TRAINING GUIDE</h3>
               <X size={24} color="var(--text-secondary)" cursor="pointer" onClick={() => setIsOpen(false)} />
             </div>
 

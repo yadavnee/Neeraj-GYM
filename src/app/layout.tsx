@@ -4,8 +4,8 @@ import Chatbot from "../components/Chatbot";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Neeraj Gym | Premium 3D Fitness",
-  description: "Experience the next generation of fitness with our premium gym, smart AI planner, and interactive 3D platform.",
+  title: "Neeraj Gym | 3D Fitness & Training Studio",
+  description: "Full-stack gym platform with interactive 3D visuals, workout planner, and Prisma member booking built by Neeraj Yadav.",
 };
 
 export default function RootLayout({
@@ -20,7 +20,13 @@ export default function RootLayout({
         {children}
         <Chatbot />
         <footer className="footer-global">
-          <p>© 2026 Neeraj Gym. All Rights Reserved. Created by Neeraj</p>
+          <p>
+            © 2026 Neeraj Gym · Built by{" "}
+            <a href="https://github.com/yadavnee" target="_blank" rel="noopener noreferrer">Neeraj Yadav</a>{" "}
+            (B.Sc. Computer Science, Mumbai) ·{" "}
+            <a href="https://www.linkedin.com/in/neeraj-yadav-a53a84458/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·{" "}
+            <a href="mailto:neerajjyadavv11@gmail.com">neerajjyadavv11@gmail.com</a>
+          </p>
         </footer>
       </body>
     </html>
