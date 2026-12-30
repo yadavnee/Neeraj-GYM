@@ -23,7 +23,7 @@ export default function RootLayout({
           <p>
             © 2026 Neeraj Gym · Built by{" "}
             <a href="https://github.com/yadavnee" target="_blank" rel="noopener noreferrer">Neeraj Yadav</a>{" "}
-            (B.Sc. Computer Science, Mumbai) ·{" "}
+            (B.Sc. CS, TCSC Mumbai · +91 84460 64681) ·{" "}
             <a href="https://www.linkedin.com/in/neeraj-yadav-a53a84458/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·{" "}
             <a href="mailto:neerajjyadavv11@gmail.com">neerajjyadavv11@gmail.com</a>
           </p>
